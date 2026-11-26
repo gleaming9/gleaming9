@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="assets/profile-header-dino.png" alt="Monochrome server racks with gleaming9's dinosaur avatar" width="720">
   <h3>Backend Developer</h3>
   <p><sub>APIs · Cloud Infrastructure · Observability</sub></p>
   <p><a href="https://github.com/woowacourse-teams/2026-poudy">Poudy</a> &nbsp;·&nbsp; <a href="https://github.com/gleaming9/ECO_BEAN">ECO-BEAN</a> &nbsp;·&nbsp; <a href="https://github.com/nesszer/Win-CodexBar/pull/593">Win-CodexBar PR</a></p>
